@@ -1,9 +1,9 @@
 ## Exceptionless專案設定
 
-* [資料過濾(Data Exclusions)](#資料過濾(Data Exclusions))
-* [錯誤堆疊(Error Stacking)](#錯誤堆疊(Error Stacking))
-* [無效資料偵測(Spam Detection)](#無效資料偵測(Spam Detection))
-* [Client組態設定(Client Configuration)](#Client組態設定(Client Configuration))
+* [資料過濾(Data Exclusions)](#%E8%B3%87%E6%96%99%E9%81%8E%E6%BF%BEdata-exclusions)
+* [錯誤堆疊(Error Stacking)](#%E9%8C%AF%E8%AA%A4%E5%A0%86%E7%96%8Aerror-stacking)
+* [雜訊偵測(Spam Detection)](#%E9%9B%9C%E8%A8%8A%E5%81%B5%E6%B8%ACspam-detection)
+* [Client組態設定(Client Configuration)](#client%E7%B5%84%E6%85%8B%E8%A8%AD%E5%AE%9Aclient-configuration)
 
 # 專案設定
 
@@ -24,6 +24,7 @@ Client預設在第一次啟動後隔5秒會執行第一次檢查(*如果在啟�
 
 ## 資料過濾(Data Exclusions)
 
+
 設定需過濾的錯誤報表資料欄位名稱時需使用逗號分隔(例：擴充資料屬性、表單欄位、Cookies、查詢參數等)。資料過濾可於專案頁面進行設定，你也可以明確地在欄位名稱前後加上`*`指定Start With、End With、Contain三種配置方式。
 
 #### 範例用法：
@@ -42,7 +43,7 @@ Client預設在第一次啟動後隔5秒會執行第一次檢查(*如果在啟�
 ### 常用方法(Common Methods)
 使用逗號分隔組成的常用方法並不會被送進錯誤堆疊。如果你的程式碼中有會引起大量錯誤的共用程式(Shared Utility)時，相信我這招很有用！
 
-## 垃圾訊息偵測(Spam Detection)
+## 雜訊偵測(Spam Detection)
 將user agents用逗號分隔組成，可以設定想要忽略的Client端。這裡也可以使用`*`進行設定，而預設值中已包含一些主要的bot，對降低大量雜訊很有幫助！
 
 ## Client組態設定(Client Configuration)
