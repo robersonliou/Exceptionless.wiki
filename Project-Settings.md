@@ -1,9 +1,9 @@
 ## Exceptionless專案設定
 
-* [Data Exclusions](#data-exclusions)
-* [Error Stacking](#error-stacking)
-* [Spam Detection](#spam-detection)
-* [Client Configuration](#client-configuration)
+* [資料過濾(Data Exclusions)](#data-exclusions)
+* [錯誤堆疊(Error Stacking)](#error-stacking)
+* [無效資料偵測(Spam Detection)](#spam-detection)
+* [Client組態設定(Client Configuration)](#client-configuration)
 
 # 專案設定
 
@@ -22,30 +22,30 @@ Client預設在第一次啟動後隔5秒會執行第一次檢查(*如果在啟�
 
 ![Exceptionless Project Settings](https://exceptionless.com/assets/settings.png)
 
-## Data Exclusions
+## 資料過濾(Data Exclusions)
 
-設定需移除的錯誤報表資料欄位名稱時需使用逗號分隔(例：擴充資料屬性、表單欄位、Cookies、查詢參數等)。Data Exclusions可於專案設定頁面進行設置，你也可以明確地在欄位名稱前後加上`*`指定Start With、End With、Contain三種型式。
+設定需過濾的錯誤報表資料欄位名稱時需使用逗號分隔(例：擴充資料屬性、表單欄位、Cookies、查詢參數等)。資料過濾可於專案頁面進行設定，你也可以明確地在欄位名稱前後加上`*`指定Start With、End With、Contain三種配置方式。
 
 #### 範例用法：
 
-* 輸入`Password`將會移除所有**名稱**為`Password`的報表資料。
-* 輸入`Password*`將會移除所有**開頭**為`Password`的報表資料。
-* 輸入`*Password`將會移除所有**結尾**為`Password`的報表資料。
-* 輸入`*Password*`將會移除所有**包含**`Password`的報表資料。
+* 輸入`Password`將會過濾所有**名稱**為`Password`的報表資料。
+* 輸入`Password*`將會過濾所有**開頭**為`Password`的報表資料。
+* 輸入`*Password`將會過濾所有**結尾**為`Password`的報表資料。
+* 輸入`*Password*`將會過濾所有**包含**`Password`的報表資料。
 
-## Error Stacking
-You can also control how errors are stacked by specifying user namespaces or common methods to ignore.
+## 錯誤堆疊(Error Stacking)
+如果你想利用Error Stacking中篩選資料，可藉由使用者命名空間(User Namespaces)及常用方法(Common Methods)設定。
 
-### User Namespaces
-A comma delimited list of the namespace names that your applications code belongs to. If this value is set, only methods inside of these namespaces will be considered as stacking targets.
+### 使用者命名空間(User Namespaces)
+依應用程式命名空間使用逗號分隔所組成。當賦予任一值後，只有在命名空間清單中的方法發生錯誤會被回傳。
 
-### Common Methods
-A comma delimited list of common method names that should not be used as stacking targets. This is useful when your code contains shared utility methods that throw a lot of errors.
+### 常用方法(Common Methods)
+使用逗號分隔組成的常用方法並不會被送進錯誤堆疊。如果你的程式碼中有會引起大量錯誤的共用程式(Shared Utility)時，相信我這招很有用！
 
-## Spam Detection
-You can also specify a comma delimited list of user agents that should be ignored client side. This list supports wildcards and by default covers a vast major of bots. This helps reduce lots of noise.
+## 垃圾訊息偵測(Spam Detection)
+將user agents用逗號分隔組成，可以設定想要忽略的Client端。這裡也可以使用`*`進行設定，而預設值中已包含一些主要的bot，對降低大量雜訊很有幫助！
 
-## Client Configuration
+## Client組態設定(Client Configuration)
 
 ![Exceptionless Client Configurations](https://exceptionless.com/assets/client-configuration.png)
 
