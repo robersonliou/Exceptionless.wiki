@@ -1,9 +1,9 @@
 ## Exceptionless專案設定
 
-* [資料過濾(Data Exclusions)](#data-exclusions)
-* [錯誤堆疊(Error Stacking)](#error-stacking)
-* [無效資料偵測(Spam Detection)](#spam-detection)
-* [Client組態設定(Client Configuration)](#client-configuration)
+* [資料過濾(Data Exclusions)](#資料過濾(Data Exclusions))
+* [錯誤堆疊(Error Stacking)](#錯誤堆疊(Error Stacking))
+* [無效資料偵測(Spam Detection)](#無效資料偵測(Spam Detection))
+* [Client組態設定(Client Configuration)](#Client組態設定(Client Configuration))
 
 # 專案設定
 
