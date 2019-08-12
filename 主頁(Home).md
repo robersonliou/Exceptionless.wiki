@@ -1,7 +1,7 @@
 ## Exceptionless文件
 
-* [開始](Getting-Started)
-* [專案設定](Project-Settings)
+* [開始](開始(Getting-Started))
+* [專案設定](專案設定(Project-Settings))
 * [安全](Security)
 * [API使用方式](API-Usage)
 * [過濾及查詢](Filtering-Searching)
