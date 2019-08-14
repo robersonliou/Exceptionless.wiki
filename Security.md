@@ -1,15 +1,14 @@
-## Exceptionless安全
+## Exceptionless雲資料安全
 
-Exceptionless follows industry best practices and uses SSL out of the box to be as secure as possible. We provide you with the tools to take your information security to the next level.
+為了遵守軟體業的最佳實踐，Exceptionless使用白箱的SSL簽章，希望能提供一個讓您安心存放資訊的平臺。
 
-### Data Exclusions
+### 資料過濾(Data Exclusions)
 
-A comma delimited list of field names that should be removed from any error report data (e.g., extended data properties, form fields, cookies and query parameters). Data Exclusions can be configured on the project settings page. You can also specify a field name with wildcards `*` to specify starts with, ends with, or contains just to be extra safe.
+設定需過濾的錯誤報表資料欄位名稱時需使用逗號分隔(例：擴充資料屬性、表單欄位、Cookies、查詢參數等)。資料過濾可於專案頁面進行設定，你也可以明確地在欄位名稱前後加上`*`指定Start With、End With及Contain三種配置方式。
 
-#### Example usage:
+#### 範例用法：
 
-Entering `Password` will remove any field **named** `Password` from the report.
-Entering `Password*` will remove any field that **starts with** `Password` from the report.
-Entering `*Password` will remove any field that **ends with** `Password` from the report.
-Entering `*Password*` will remove any field that **contains** `Password` from the report.
-
+* 輸入`Password`將會過濾所有**名稱**為`Password`的報表資料。
+* 輸入`Password*`將會過濾所有**開頭**為`Password`的報表資料。
+* 輸入`*Password`將會過濾所有**結尾**為`Password`的報表資料。
+* 輸入`*Password*`將會過濾所有**包含**`Password`的報表資料。
