@@ -3,24 +3,24 @@
 我們使用Swagger及Swashbucke來自動產生及更新文件(所以在自架環境也可以獨立運作)，這對於一些想利用Exceptionless開發自己工具或儀錶板的使用者是不錯的資源。
 
 ## Index
-* Setup
- * [Accessing the API](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#1-accessing-the-api)
- * [Get Your User Scoped Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#2-get-your-user-scoped-token)
- * [Get a New Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#3-get-a-new-token)
+ * 安裝
+ * [API存取](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#1-accessing-the-api)
+ * [取得你的Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#2-get-your-user-scoped-token)
+ * [取得新的Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#3-get-a-new-token)
 
-* Usage
+ * 使用方式
  * [Posting an Event](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#posting-an-event)
- * [Get Event by Reference ID](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-by-reference-id)
- * [Get Event via Search Filter](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-via-search-filter)
- * [Get Organizations and Projects](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-organizations-and-projects)
- * [How to Authenticate to the API](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#how-to-authenticate-to-the-api)
-   * [Bearer Authentication](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#bearer-authentication)
-    * [Authenticate via Query String](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#authenticate-via-query-string)
+ * [使用Reference ID取得事件](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-by-reference-id)
+ * [使用查詢過濾器取得事件](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-via-search-filter)
+ * [取得組織及專案資訊](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-organizations-and-projects)
+ * [如何驗證API](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#how-to-authenticate-to-the-api)
+ * [Bearer Authentication](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#bearer-authentication)
+ * [透過Query String授權](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#authenticate-via-query-string)
 
 ***
 ***
 
-## Setup
+## 安裝
 ### 1. Accessing the API
 
 To access the Exceptionless API, visit <https://api.exceptionless.io> and click on the `API Documentation` link to be taken to the API documentation.
