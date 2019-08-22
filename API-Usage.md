@@ -1,6 +1,6 @@
-## Exceptionless API Usage
+## Exceptionless API 使用指南
 
-Our API utilizes Swagger and Swashbuckle to automatically generate, update, and display documentation (which means it works automatically on self-hosted environments), is a great resource for our users that want to get their hands dirty and use Exceptionless data to roll their own tools, dashboards, etc.
+我們使用Swagger及Swashbucke來自動產生及更新文件(所以在自架環境也可以獨立運作)，這對於一些想利用Exceptionless開發自己工具或儀錶板的使用者是不錯的資源。
 
 ## Index
 * Setup
