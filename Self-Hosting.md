@@ -1,5 +1,3 @@
-[原文參考](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting)
-
 # Docker
 如果你想自架Exceptionless的話，千萬不要錯過這個章節！
  
@@ -99,3 +97,5 @@ EX_ConnectionStrings__Storage: provider=azurestorage;
 * 你可以將`Serilog__MinimumLevel__Default`值設定為`Debug`以取得更多log詳細資訊。
 
 #### 如果你在尋找Exceptionless舊版文件的話請點選[這裡](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting-Previous-Versions)。
+
+[原文參考](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting)
