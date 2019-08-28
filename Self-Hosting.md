@@ -22,7 +22,7 @@
 3. 依步驟1的dns設定更新`EX_ApiUrl`及`EX_BaseURL`。
 
 # Kubernetes(k8s)
-如需將Exceptionless架設在k8s環境，請參考本章節。我們做了很大的努力讓它可以跑在k8s上，非常感謝所有付出的contributor！
+如需將Exceptionless架設在k8s環境，請參考本章節。使用k8s安裝的部分目前正在進行中，如果你願意一起入坑的話我們會非常感激的！
 
 ### 系統需求
 * <a href="https://kubernetes.io" target="_blank">Kubernetes 1.14+</a>
