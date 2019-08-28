@@ -43,7 +43,7 @@
 
 所以的配置選項及設定都可以在這些[設定類別](https://github.com/exceptionless/Exceptionless/tree/master/src/Exceptionless.Core/Configuration)中找到。
 
-_如果你想要在`docker-compose`檔中調整配置參數，請務必將`EX_`及`EX_ConnectionStrings__`開頭去掉。_
+_如果你想要在`docker-compose`檔中調整配置參數，請務必將`EX_ConnectionStrings__`前綴字`EX_`去掉。_
 
 ### ConnectionStrings
 ```yml
@@ -58,7 +58,7 @@ EX_ConnectionStrings__Metrics: provider=statsd;server=localhost
 EX_ConnectionStrings__Queue: provider=redis;
 EX_ConnectionStrings__Storage: provider=azurestorage;
 ```
-只要加上`;`符號，你就可以在任何連接字串中加入參數。舉例而言，你可以加上`EX_ConnectionStrings__Elasticsearch`字串透過為Elasticsearch加入[shards及replicas](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/_basic_concepts.html#getting-started-shards-and-replicas)。以Elasticsearch cluster(3 nodes, 2 masters)為例，你需要加上`shards=3;replicas=1`。
+只要加上`;`符號，你就可以在任何連接字串中加入參數。舉例而言，你可以編輯`EX_ConnectionStrings__Elasticsearch`，為Elasticsearch加入[shards及replicas](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/_basic_concepts.html#getting-started-shards-and-replicas)。以Elasticsearch cluster(3 nodes, 2 masters)為例，你需要加上`shards=3;replicas=1`。
 
 `provider`的值代表使用的抽象媒介。我們簡化了一些設定，透過當前provider名稱自動查找對應資源的連接字串，並將成對的key-value連接在後(請參考上方redis配置)。
 
