@@ -65,7 +65,7 @@ EX_ConnectionStrings__Storage: provider=azurestorage;
 ### General Configuration
 1. `EX_ApiUrl`可設定api外部連結網址。
 2. `EX_BaseUrl`可設定Exceptionless網站外部連結網址。如果你沒有遵照下方選項中的urls格式設定，請記得在base url後面加上hasgbang(`/#!`)。
-3. 如果要解除寄信人數限制，請將`EX_AppMode`調整為`Production`。
+3. 如果要解除寄信限制，請將`EX_AppMode`調整為`Production`，在`Deployment`模式預設是不會寄信的。
 4. 請快速地將所有設置選項看過一遍，並確認你要使用的設定可以在[設定類別](https://github.com/exceptionless/Exceptionless/tree/master/src/Exceptionless.Core/Configuration)中找到。
 
 #### AD驗證
