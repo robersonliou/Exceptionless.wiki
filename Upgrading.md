@@ -1,6 +1,6 @@
 **升級前請確認是否已進行檔案備份!** 
 
-**如果你的版本為v1或v2[v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0)，升級至最新release版本前，請先升級至 [v3.0](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0)。**
+**如果你的版本為v1或[v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0)，升級至最新release版本前，請先升級至 [v3.0](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0)。**
 
 執行以下步驟後升至v4.0.0版後，你可以依[setup section](Self-Hosting#production)完成Exceptionless最新版本更新。
 
