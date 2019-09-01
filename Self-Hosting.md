@@ -38,7 +38,7 @@
 
 現在你可以建立帳號、組織及專案，並發送新的事件了！
 
-# Configuration
+# 組態設定
 接著說明如何在k8s instance中使用`exceptionless-config`設定Exceptionless。所有的Exceptionlessxceptionless設定鍵值都是`EX_`開頭的。請注意，你也可以透過在docker中設定環境變數的方式設定這些指令。
 
 所以的配置選項及設定都可以在這些[設定類別](https://github.com/exceptionless/Exceptionless/tree/master/src/Exceptionless.Core/Configuration)中找到。
