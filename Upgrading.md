@@ -2,7 +2,7 @@
 
 **如果你的版本為v1或[v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0)，升級至最新release版本前，請先升級至 [v3.0](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0)。**
 
-執行以下步驟後升至v4.0.0版後，你可以依[setup section](Self-Hosting#production)完成Exceptionless最新版本更新。
+執行以下步驟後升至v4.0.0版後，你可以依[自架服務](Self-Hosting#production)完成Exceptionless最新版本更新。
 
 ## 版本v4升至v5
 我們目前提供的發佈版本只有官方的docker映像檔，所以在開始前請依照[安裝導引](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting)完成docker/kubernetes安裝。
