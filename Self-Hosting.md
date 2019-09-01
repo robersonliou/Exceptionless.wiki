@@ -45,7 +45,7 @@
 
 _如果你想要在`docker-compose`檔中調整配置參數，請務必將`EX_ConnectionStrings__`前綴字`EX_`去掉。_
 
-### ConnectionStrings
+### 連接字串
 ```yml
 # connection string used for any provider specifying Redis. 
 EX_ConnectionStrings__Redis: server=localhost:6379,abortConnect=false
@@ -62,7 +62,7 @@ EX_ConnectionStrings__Storage: provider=azurestorage;
 
 `provider`的值代表使用的抽象媒介。我們簡化了一些設定，透過當前provider名稱自動查找對應資源的連接字串，並將成對的key-value連接在後(請參考上方redis配置)。
 
-### General Configuration
+### 一般設定
 1. `EX_ApiUrl`可設定api外部連結網址。
 2. `EX_BaseUrl`可設定Exceptionless網站外部連結網址。如果你沒有遵照下方選項中的urls格式設定，請記得在base url後面加上hasgbang(`/#!`)。
 3. 如果要解除寄信限制，請將`EX_AppMode`調整為`Production`，在`Deployment`模式預設是不會寄信的。
@@ -88,10 +88,10 @@ EX_ConnectionStrings__Storage: provider=azurestorage;
 4. 於`exceptionless-config`設定檔中給定`ConnectionStrings__OAuth`數值，如`SlackId=YOUR_ID;SlackSecret=YOUR_SECRET;`，並重啟相關的pods。
 5. 如果你已經載入過Exceptionless頁面，必須執行[強制重新整理](Exceptionless)後設定才會生效。
 
-# Upgrading
+# 升級
 此版本更新細節請參考[Upgrading](https://github.com/exceptionless/Exceptionless/wiki/Upgrading)
 
-# Troubleshooting
+# 問題排除
 如果你有問題可以試著依下列步驟解決，你可以透過open issue或使用[slack](https://slack.exceptionless.com)聯繫我們。
 * 請確認是否已更新至[最新版本](https://github.com/exceptionless/Exceptionless/releases)，你可以透過[`http://localhost/api/v2/about`](http://localhost/api/v2/about)獲得目前版本資訊。
 * 你可以將`Serilog__MinimumLevel__Default`值設定為`Debug`以取得更多log詳細資訊。
