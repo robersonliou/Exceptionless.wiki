@@ -1,4 +1,4 @@
-## Exceptionless雲資料安全
+## Exceptionless資料安全（雲端版）
 
 為了遵守軟體業的最佳實踐，Exceptionless使用白箱的SSL簽章，希望能提供一個讓您安心存放資訊的平臺。
 
